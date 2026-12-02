@@ -1,0 +1,5 @@
+nombre: Pablo Vega Bazán
+github: Pablovega1401
+web: https://github.com/pablovega1401/pvegbaz1401.github.io.
+frase: Soy una persona muy trabajadora.
+
